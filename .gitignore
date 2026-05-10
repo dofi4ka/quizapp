@@ -1,5 +1,7 @@
 # build output
 dist/
+# Astro DB local libSQL file (default ASTRO_DATABASE_FILE in astro.config.mjs)
+local.db
 # generated types
 .astro/
 
